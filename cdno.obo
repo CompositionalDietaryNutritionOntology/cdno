@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: releases/2026-11-17
+data-version: releases/2026-12-14
 subsetdef: 1:STAR ""
 subsetdef: 2:STAR ""
 subsetdef: 3:STAR ""
@@ -104,13 +104,15 @@ name: soluble dietary fibre
 def: "Dietary fibre which dissolves in water and is partially or completely fermented in the colon of monogastric animals by gut bacteria." [http://dx.doi.org/10.20431/2454-6224.0310004, https://doi.org/10.4141/A05-049]
 synonym: "water soluble dietary fibre" EXACT []
 is_a: CDNO:0000005 ! dietary fibre
-is_a: CHEBI:16646 ! carbohydrate
 
 [Term]
 id: CDNO:0000007
 name: resistant starch
 def: "A portion of starch that cannot be digested by amylases in the small intestine" [https://academic.oup.com/advances/article/4/6/587/4595564, https://pubmed.ncbi.nlm.nih.gov/2998174/]
-is_a: CDNO:0000006 ! soluble dietary fibre
+is_a: CDNO:0000008 ! insoluble dietary fibre
+is_a: CDNO:0000032 ! high molecular weight dietary fibre
+is_a: CDNO:0000033 ! fermentable dietary fibre
+is_a: CDNO:0000036 ! added dietary fibre
 
 [Term]
 id: CDNO:0000008
@@ -308,7 +310,7 @@ is_a: CDNO:0000006 ! soluble dietary fibre
 id: CDNO:0000040
 name: low molecular weight dietary fibre
 def: "Dietary fibre oligomers of degree of polymerization (DP) > 2 which remain soluble in 78% aqueous ethanol and are not digested by enzymes of the human digestive tract." [https://doi.org/10.1093/jaoacint/qsad051]
-is_a: CDNO:0000006 ! soluble dietary fibre
+is_a: CDNO:0000039 ! soluble dietary fibre soluble (SDFS)
 
 [Term]
 id: CDNO:0000041
@@ -360,8 +362,9 @@ id: CDNO:0000047
 name: nondigestible oligosaccharide
 def: "A dietary fiber consisting of 3-9 monomeric units not digested by enzymes of the human digestive tract and soluble in water." [https://www.eurofir.org/our-resources/eurofir-thesauri/]
 synonym: "Oligosaccharide, nondigestible, Resistant Oligosaccharide" EXACT []
-is_a: CDNO:0000005 ! dietary fibre
-is_a: CHEBI:50699 ! oligosaccharide
+is_a: CDNO:0000033 ! fermentable dietary fibre
+is_a: CDNO:0000036 ! added dietary fibre
+is_a: CDNO:0000040 ! low molecular weight dietary fibre
 
 [Term]
 id: CDNO:0000048
@@ -385,26 +388,21 @@ def: "A highly water-soluble or water-dispersible polysaccharide that readily di
 synonym: "hydrocolloid" EXACT []
 is_a: CDNO:0000032 ! high molecular weight dietary fibre
 is_a: CDNO:0000033 ! fermentable dietary fibre
-is_a: CDNO:0000038 ! soluble dietary fibre precipitate (SDFP)
 is_a: CDNO:0000041 ! non-starch polysaccharide
 
 [Term]
 id: CDNO:0000051
 name: resistant glucan
 is_a: CDNO:0000006 ! soluble dietary fibre
+is_a: CDNO:0000032 ! high molecular weight dietary fibre
 is_a: CDNO:0000033 ! fermentable dietary fibre
 is_a: CDNO:0000036 ! added dietary fibre
-is_a: CHEBI:37163 ! glucan
 
 [Term]
 id: CDNO:0000052
 name: arabinoxylan-oligosaccharide
 def: "A nondigestible oligosaccharide composed of a backbone of β-(1→4)-linked d-xylopyranosyl residues partially substituted with arabinofuranosyl side chains." [https://doi.org/10.1016/j.carbpol.2024.122933, https://www.sciencedirect.com/science/article/pii/S0008621500000951\,%20https\://doi.org/10.1111/j.1751-7915.2008.00064.x]
 synonym: "arabinoxylo-oligosaccharide" EXACT []
-is_a: CDNO:0000033 ! fermentable dietary fibre
-is_a: CDNO:0000036 ! added dietary fibre
-is_a: CDNO:0000037 ! prebiotic dietary fibre
-is_a: CDNO:0000039 ! soluble dietary fibre soluble (SDFS)
 is_a: CDNO:0000047 ! nondigestible oligosaccharide
 
 [Term]
@@ -481,10 +479,10 @@ id: CDNO:0100008
 name: glucomannan derived from hemicellulose
 def: "Glucomannan which is derived from hemicellulose." []
 comment: Term has been declared redundant by the The Fiber Ontology Working Group
+is_a: CDNO:0100005 ! mannan derived from hemicellulose
 is_a: CHEBI:17020 ! glucomannan
 intersection_of: CHEBI:17020 ! glucomannan
 intersection_of: RO:0001000 CHEBI:61266 ! derives from hemicellulose
-relationship: RO:0001000 CHEBI:61266 ! derives from hemicellulose
 is_obsolete: true
 
 [Term]
@@ -520,10 +518,10 @@ relationship: RO:0001000 CHEBI:61266 ! derives from hemicellulose
 id: CDNO:0100012
 name: galactomannan derived from hemicellulose
 def: "Galactomannan which is derived from hemicellulose." []
+is_a: CDNO:0100005 ! mannan derived from hemicellulose
 is_a: CHEBI:27680 ! galactomannan
 intersection_of: CHEBI:27680 ! galactomannan
 intersection_of: RO:0001000 CHEBI:61266 ! derives from hemicellulose
-relationship: RO:0001000 CHEBI:61266 ! derives from hemicellulose
 
 [Term]
 id: CDNO:0100013
@@ -826,7 +824,7 @@ relationship: RO:0001000 CDNO:0100008 ! derives from glucomannan derived from he
 id: CDNO:0100046
 name: mannose derived from glucomannan derived from hemicellulose
 def: "Mannose which is derived from glucomannan derived from hemicellulose." []
-is_a: CHEBI:37684 ! mannose
+is_a: CDNO:0100040 ! mannose derived from mannan derived from hemicellulose
 intersection_of: CHEBI:37684 ! mannose
 intersection_of: RO:0001000 CDNO:0100008 ! derives from glucomannan derived from hemicellulose
 relationship: RO:0001000 CDNO:0100008 ! derives from glucomannan derived from hemicellulose
@@ -1170,8 +1168,7 @@ name: concentration of raffinose family oligosaccharide in material entity
 def: "The concentration of raffinose family oligosaccharide when measured in some material entity." []
 synonym: "material entity raffinose family oligosaccharide concentration" EXACT []
 xref: INFOODs:RAFS
-is_a: CDNO:0200028 ! concentration of oligosaccharide in material entity
-is_a: CDNO:0200036 ! concentration of soluble dietary fibre in material entity
+is_a: CDNO:0201056 ! concentration of nondigestible oligosaccharide in material entity
 
 [Term]
 id: CDNO:0200030
@@ -1260,7 +1257,6 @@ xref: USDA_nutrient_nbr:293.2
 xref: USDA_nutrient_nbr:295
 xref: USDA_nutrient_nbr:953
 xref: USDA_nutrient_nbr:954
-is_a: CDNO:0200005 ! concentration of carbohydrate in material entity
 is_a: CDNO:0200035 ! concentration of dietary fibre in material entity
 
 [Term]
@@ -1277,7 +1273,10 @@ xref: USDA_fdc_id:1009
 xref: USDA_fdc_id:1071
 xref: USDA_nutrient_nbr:209
 xref: USDA_nutrient_nbr:283
-is_a: CDNO:0200036 ! concentration of soluble dietary fibre in material entity
+is_a: CDNO:0200038 ! concentration of insoluble dietary fibre in material entity
+is_a: CDNO:0201040 ! concentration of high molecular weight dietary fibre in material entity
+is_a: CDNO:0201041 ! concentration of fermentable dietary fibre in material entity
+is_a: CDNO:0201044 ! concentration of added dietary fibre in material entity
 
 [Term]
 id: CDNO:0200038
@@ -1411,9 +1410,7 @@ name: concentration of cysteine in material entity
 def: "The concentration of cysteine when measured in some material entity." []
 synonym: "material entity cysteine concentration" EXACT []
 xref: INFOODs:CYSTE
-xref: USDA_fdc_id:1216
 xref: USDA_fdc_id:1232
-xref: USDA_nutrient_nbr:507
 xref: USDA_nutrient_nbr:526
 is_a: CDNO:0200464 ! concentration of amino acid in material entity
 is_a: CDNO:0200627 ! concentration of organosulfur compound in material entity
@@ -4311,8 +4308,9 @@ synonym: "material entity lignin concentration" EXACT []
 xref: INFOODs:LIGN
 xref: USDA_fdc_id:1080
 xref: USDA_nutrient_nbr:292
-is_a: CDNO:0200035 ! concentration of dietary fibre in material entity
-is_a: CDNO:0200398 ! concentration of phenylpropanoid in material entity
+is_a: CDNO:0200038 ! concentration of insoluble dietary fibre in material entity
+is_a: CDNO:0201040 ! concentration of high molecular weight dietary fibre in material entity
+is_a: CDNO:0201042 ! concentration of non-fermentable dietary fibre in material entity
 
 [Term]
 id: CDNO:0200403
@@ -4627,9 +4625,7 @@ def: "The concentration of tartaric acid when measured in some material entity."
 synonym: "material entity tartaric acid concentration" EXACT []
 xref: INFOODs:TARAC
 xref: USDA_fdc_id:1047
-xref: USDA_fdc_id:1048
 xref: USDA_nutrient_nbr:251
-xref: USDA_nutrient_nbr:252
 is_a: CDNO:0200422 ! concentration of organic acid in material entity
 
 [Term]
@@ -4746,7 +4742,7 @@ def: "The concentration of glucomannan when measured in some material entity." [
 synonym: "material entity glucomannan concentration" EXACT []
 xref: INFOODs:GLUMN
 xref: INFOODs:GLUMNM
-is_a: CDNO:0200010 ! concentration of hemicellulose in material entity
+is_a: CDNO:0200463 ! concentration of mannan in material entity
 
 [Term]
 id: CDNO:0200451
@@ -4820,7 +4816,8 @@ def: "The concentration of galactomannan when measured in some material entity."
 synonym: "material entity galactomannan concentration" EXACT []
 xref: INFOODs:GALMN
 xref: INFOODs:GALMNM
-is_a: CDNO:0200006 ! concentration of polysaccharide in material entity
+is_a: CDNO:0200463 ! concentration of mannan in material entity
+is_a: CDNO:0200694 ! concentration of gum in material entity
 
 [Term]
 id: CDNO:0200460
@@ -4879,7 +4876,8 @@ name: concentration of galactan in material entity
 def: "The concentration of galactan when measured in some material entity." []
 synonym: "material entity galactan concentration" EXACT []
 xref: INFOODs:GALTN
-is_a: CDNO:0200006 ! concentration of polysaccharide in material entity
+is_a: CDNO:0201041 ! concentration of fermentable dietary fibre in material entity
+is_a: CDNO:0201051 ! concentration of non-starch non-cellulosic polysaccharide in material entity
 
 [Term]
 id: CDNO:0200467
@@ -4957,6 +4955,7 @@ def: "The concentration of glucomannan derived from hemicellulose when measured 
 synonym: "material entity glucomannan derived from hemicellulose concentration" EXACT []
 xref: INFOODs:GLUMNM
 is_a: CDNO:0200450 ! concentration of glucomannan in material entity
+is_a: CDNO:0200473 ! concentration of mannan derived from hemicellulose in material entity
 
 [Term]
 id: CDNO:0200477
@@ -4989,6 +4988,7 @@ def: "The concentration of galactomannan derived from hemicellulose when measure
 synonym: "material entity galactomannan derived from hemicellulose concentration" EXACT []
 xref: INFOODs:GALMN
 is_a: CDNO:0200459 ! concentration of galactomannan in material entity
+is_a: CDNO:0200473 ! concentration of mannan derived from hemicellulose in material entity
 
 [Term]
 id: CDNO:0200481
@@ -5297,7 +5297,7 @@ name: concentration of mannose derived from glucomannan derived from hemicellulo
 def: "The concentration of mannose derived from glucomannan derived from hemicellulose when measured in some material entity." []
 synonym: "material entity mannose derived from glucomannan derived from hemicellulose concentration" EXACT []
 xref: INFOODs:MANFB
-is_a: CDNO:0200022 ! concentration of mannose in material entity
+is_a: CDNO:0200508 ! concentration of mannose derived from mannan derived from hemicellulose in material entity
 
 [Term]
 id: CDNO:0200515
@@ -6652,7 +6652,7 @@ id: CDNO:0200691
 name: concentration of cyclodextrin in material entity
 def: "The concentration of cyclodextrin when measured in some material entity." []
 synonym: "material entity cyclodextrin concentration" EXACT []
-is_a: CDNO:0200690 ! concentration of maltodextrin in material entity
+is_a: CDNO:0201056 ! concentration of nondigestible oligosaccharide in material entity
 
 [Term]
 id: CDNO:0200692
@@ -6695,7 +6695,7 @@ id: CDNO:0200697
 name: concentration of carrageenan in material entity
 def: "The concentration of carrageenan when measured in some material entity." []
 synonym: "material entity carrageenan concentration" EXACT []
-is_a: CDNO:0200694 ! concentration of gum in material entity
+is_a: CDNO:0200036 ! concentration of soluble dietary fibre in material entity
 
 [Term]
 id: CDNO:0200698
@@ -6724,6 +6724,7 @@ name: concentration of xanthan in material entity
 def: "The concentration of xanthan when measured in some material entity." []
 synonym: "material entity xanthan concentration" EXACT []
 is_a: CDNO:0200694 ! concentration of gum in material entity
+is_a: CDNO:0201060 ! concentration of polysaccharide-based hydrocolloid in material entity
 
 [Term]
 id: CDNO:0200702
@@ -6865,6 +6866,7 @@ id: CDNO:0200719
 name: concentration of chitosan in material entity
 def: "The concentration of chitosan when measured in some material entity." []
 synonym: "material entity chitosan concentration" EXACT []
+is_a: CDNO:0200005 ! concentration of carbohydrate in material entity
 is_a: CDNO:0201040 ! concentration of high molecular weight dietary fibre in material entity
 is_a: CDNO:0201046 ! concentration of soluble dietary fibre precipitate (SDFP) in material entity
 is_a: CDNO:0201051 ! concentration of non-starch non-cellulosic polysaccharide in material entity
@@ -9198,7 +9200,7 @@ id: CDNO:0201048
 name: concentration of low molecular weight dietary fibre in material entity
 def: "The concentration of low molecular weight dietary fibre when measured in some material entity." []
 synonym: "material entity low molecular weight dietary fibre concentration" EXACT []
-is_a: CDNO:0200036 ! concentration of soluble dietary fibre in material entity
+is_a: CDNO:0201047 ! concentration of soluble dietary fibre soluble (SDFS) in material entity
 
 [Term]
 id: CDNO:0201049
@@ -9229,6 +9231,7 @@ id: CDNO:0201052
 name: concentration of chitin in material entity
 def: "The concentration of chitin when measured in some material entity." []
 synonym: "material entity chitin concentration" EXACT []
+is_a: CDNO:0200005 ! concentration of carbohydrate in material entity
 is_a: CDNO:0200038 ! concentration of insoluble dietary fibre in material entity
 is_a: CDNO:0201040 ! concentration of high molecular weight dietary fibre in material entity
 is_a: CDNO:0201051 ! concentration of non-starch non-cellulosic polysaccharide in material entity
@@ -9261,8 +9264,9 @@ id: CDNO:0201056
 name: concentration of nondigestible oligosaccharide in material entity
 def: "The concentration of nondigestible oligosaccharide when measured in some material entity." []
 synonym: "material entity nondigestible oligosaccharide concentration" EXACT []
-is_a: CDNO:0200028 ! concentration of oligosaccharide in material entity
-is_a: CDNO:0200035 ! concentration of dietary fibre in material entity
+is_a: CDNO:0201041 ! concentration of fermentable dietary fibre in material entity
+is_a: CDNO:0201044 ! concentration of added dietary fibre in material entity
+is_a: CDNO:0201048 ! concentration of low molecular weight dietary fibre in material entity
 
 [Term]
 id: CDNO:0201057
@@ -9295,7 +9299,6 @@ def: "The concentration of polysaccharide-based hydrocolloid when measured in so
 synonym: "material entity polysaccharide-based hydrocolloid concentration" EXACT []
 is_a: CDNO:0201040 ! concentration of high molecular weight dietary fibre in material entity
 is_a: CDNO:0201041 ! concentration of fermentable dietary fibre in material entity
-is_a: CDNO:0201046 ! concentration of soluble dietary fibre precipitate (SDFP) in material entity
 is_a: CDNO:0201049 ! concentration of non-starch polysaccharide in material entity
 
 [Term]
@@ -9304,7 +9307,7 @@ name: concentration of resistant glucan in material entity
 def: "The concentration of resistant glucan when measured in some material entity." []
 synonym: "material entity resistant glucan concentration" EXACT []
 is_a: CDNO:0200036 ! concentration of soluble dietary fibre in material entity
-is_a: CDNO:0200468 ! concentration of glucan in material entity
+is_a: CDNO:0201040 ! concentration of high molecular weight dietary fibre in material entity
 is_a: CDNO:0201041 ! concentration of fermentable dietary fibre in material entity
 is_a: CDNO:0201044 ! concentration of added dietary fibre in material entity
 
@@ -9313,10 +9316,6 @@ id: CDNO:0201062
 name: concentration of arabinoxylan-oligosaccharide in material entity
 def: "The concentration of arabinoxylan-oligosaccharide when measured in some material entity." []
 synonym: "material entity arabinoxylan-oligosaccharide concentration" EXACT []
-is_a: CDNO:0201041 ! concentration of fermentable dietary fibre in material entity
-is_a: CDNO:0201044 ! concentration of added dietary fibre in material entity
-is_a: CDNO:0201045 ! concentration of prebiotic dietary fibre in material entity
-is_a: CDNO:0201047 ! concentration of soluble dietary fibre soluble (SDFS) in material entity
 is_a: CDNO:0201056 ! concentration of nondigestible oligosaccharide in material entity
 
 [Term]
@@ -12469,6 +12468,7 @@ xref: wikipedia.en:Chitosan {source="wikipedia.en"}
 is_a: CDNO:0000032 ! high molecular weight dietary fibre
 is_a: CDNO:0000038 ! soluble dietary fibre precipitate (SDFP)
 is_a: CDNO:0000043 ! non-starch non-cellulosic polysaccharide
+is_a: CHEBI:16646 ! carbohydrate
 property_value: chemrof:charge "0" xsd:integer
 property_value: chemrof:generalized_empirical_formula "(C6H11NO4)n.H2O" xsd:string
 property_value: chemrof:inchi_key_string "MSWZFWKMSRAUBD-QZABAPFNSA-N" xsd:string
@@ -13719,6 +13719,7 @@ property_value: chemrof:smiles_string "O=C(O)C(=O)O" xsd:string
 
 [Term]
 id: CHEBI:16997
+name: propane-1,2-diol
 is_a: CHEBI:26191 ! polyol
 
 [Term]
@@ -13865,7 +13866,7 @@ xref: pubmed:8365697 {source="pubmed"}
 xref: pubmed:9742462 {source="pubmed"}
 xref: reaxys:11315759 {source="reaxys"}
 xref: reaxys:8188346 {source="reaxys"}
-is_a: CHEBI:61266 ! hemicellulose
+is_a: CHEBI:28808 ! mannan
 
 [Term]
 id: CHEBI:17029
@@ -13890,6 +13891,7 @@ xref: kegg.glycan:G10483 {source="kegg.glycan"}
 is_a: CDNO:0000008 ! insoluble dietary fibre
 is_a: CDNO:0000032 ! high molecular weight dietary fibre
 is_a: CDNO:0000043 ! non-starch non-cellulosic polysaccharide
+is_a: CHEBI:16646 ! carbohydrate
 property_value: chemrof:charge "0" xsd:integer
 property_value: chemrof:generalized_empirical_formula "(C8H13NO5)n.H2O" xsd:string
 property_value: chemrof:inchi_key_string "OVRNDRQMDRJTHS-FMDGEEDCSA-N" xsd:string
@@ -17887,6 +17889,7 @@ subset: 2:STAR
 synonym: "xanthan" RELATED [uniprot_ft]
 xref: pubmed:14538095 {source="pubmed"}
 is_a: CDNO:0000031 ! gum
+is_a: CDNO:0000050 ! polysaccharide-based hydrocolloid
 
 [Term]
 id: CHEBI:190294
@@ -18961,7 +18964,7 @@ def: "A macrocycle composed of five or more <small>D</small>-glucopyranose units
 subset: 3:STAR
 synonym: "cyclodextrins" RELATED [chebi]
 xref: wikipedia.en:Cyclodextrin {source="wikipedia.en"}
-is_a: CHEBI:25140 ! maltodextrin
+is_a: CDNO:0000047 ! nondigestible oligosaccharide
 
 [Term]
 id: CHEBI:23652
@@ -20792,7 +20795,8 @@ def: "A heteroglycan consisting of a mannan backbone with galactose side groups.
 subset: 3:STAR
 xref: pubmed:1375195 {source="pubmed"}
 xref: pubmed:2426444 {source="pubmed"}
-is_a: CHEBI:18154 ! polysaccharide
+is_a: CDNO:0000031 ! gum
+is_a: CHEBI:28808 ! mannan
 
 [Term]
 id: CHEBI:27693
@@ -27695,7 +27699,7 @@ synonym: "carraghenans" RELATED [chebi]
 xref: cas:9000-07-1 {source="cas"}
 xref: kegg.compound:C08818 {source="kegg.compound"}
 xref: kegg.drug:D03411 {source="kegg.drug"}
-is_a: CDNO:0000031 ! gum
+is_a: CDNO:0000006 ! soluble dietary fibre
 
 [Term]
 id: CHEBI:3461
@@ -28480,7 +28484,8 @@ synonym: "galactans" RELATED [chebi]
 xref: kegg.compound:C05796 {source="kegg.compound"}
 xref: kegg.glycan:G10534 {source="kegg.glycan"}
 xref: pubmed:8154046 {source="pubmed"}
-is_a: CHEBI:18154 ! polysaccharide
+is_a: CDNO:0000033 ! fermentable dietary fibre
+is_a: CDNO:0000043 ! non-starch non-cellulosic polysaccharide
 property_value: chemrof:generalized_empirical_formula "(C12H20O11)n" xsd:string
 
 [Term]
@@ -32552,8 +32557,9 @@ alt_id: CHEBI:25037
 def: "A polyphenylpropanoid derived from three monolignol monomers: <i>trans</i>-<em>p</em>-coumaryl alcohol, coniferol and <i>trans</i>-sinapyl alcohol. There is extensive cross-linking and no defined primary structure." []
 subset: 3:STAR
 xref: wikipedia.en:Lignin {source="wikipedia.en"}
-is_a: CDNO:0000005 ! dietary fibre
-is_a: CHEBI:26004 ! phenylpropanoid
+is_a: CDNO:0000008 ! insoluble dietary fibre
+is_a: CDNO:0000032 ! high molecular weight dietary fibre
+is_a: CDNO:0000034 ! non-fermentable dietary fibre
 
 [Term]
 id: CHEBI:64709
@@ -34340,8 +34346,7 @@ xref: pubmed:23621405 {source="pubmed"}
 xref: pubmed:23727589 {source="pubmed"}
 xref: pubmed:23879777 {source="pubmed"}
 xref: pubmed:23882273 {source="pubmed"}
-is_a: CDNO:0000006 ! soluble dietary fibre
-is_a: CHEBI:50699 ! oligosaccharide
+is_a: CDNO:0000047 ! nondigestible oligosaccharide
 
 [Term]
 id: CHEBI:7502

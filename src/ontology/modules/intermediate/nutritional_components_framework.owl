@@ -158,7 +158,6 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000006">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000005"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16646"/>
         <obo:IAO_0000115 xml:lang="en">Dietary fibre which dissolves in water and is partially or completely fermented in the colon of monogastric animals by gut bacteria.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym xml:lang="en">water soluble dietary fibre</oboInOwl:hasExactSynonym>
         <rdfs:label>soluble dietary fibre</rdfs:label>
@@ -176,7 +175,11 @@
     <!-- http://purl.obolibrary.org/obo/CDNO_0000007 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000007">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000005"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000008"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000032"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000036"/>
         <obo:IAO_0000115 xml:lang="en">A portion of starch that cannot be digested by amylases in the small intestine</obo:IAO_0000115>
         <rdfs:label>resistant starch</rdfs:label>
     </owl:Class>
@@ -634,7 +637,7 @@
     <!-- http://purl.obolibrary.org/obo/CDNO_0000040 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000040">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000039"/>
         <obo:IAO_0000115 xml:lang="en">Dietary fibre oligomers of degree of polymerization (DP) &gt; 2 which remain soluble in 78% aqueous ethanol and are not digested by enzymes of the human digestive tract.</obo:IAO_0000115>
         <rdfs:label>low molecular weight dietary fibre</rdfs:label>
     </owl:Class>
@@ -758,7 +761,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000047">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000005"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50699"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000036"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000040"/>
         <obo:IAO_0000115 xml:lang="en">A dietary fiber consisting of 3-9 monomeric units not digested by enzymes of the human digestive tract and soluble in water.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym xml:lang="en">Oligosaccharide, nondigestible, Resistant Oligosaccharide</oboInOwl:hasExactSynonym>
         <rdfs:label>nondigestible oligosaccharide</rdfs:label>
@@ -815,9 +820,6 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000050">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000032"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000033"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000035"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000036"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000038"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000041"/>
         <obo:IAO_0000115 xml:lang="en">A highly water-soluble or water-dispersible polysaccharide that readily dissolves or disperses to form highly hydrated entities of colloidal (nanoscale) dimensions</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym xml:lang="en">hydrocolloid</oboInOwl:hasExactSynonym>
@@ -835,10 +837,11 @@
     <!-- http://purl.obolibrary.org/obo/CDNO_0000051 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000051">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000005"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000032"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000033"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000036"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_37163"/>
         <rdfs:label>resistant glucan</rdfs:label>
     </owl:Class>
     
@@ -847,10 +850,6 @@
     <!-- http://purl.obolibrary.org/obo/CDNO_0000052 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0000052">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000033"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000036"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000037"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000039"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000047"/>
         <obo:IAO_0000115 xml:lang="en">A nondigestible oligosaccharide composed of a backbone of β-(1→4)-linked d-xylopyranosyl residues partially substituted with arabinofuranosyl side chains.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym xml:lang="en">arabinoxylo-oligosaccharide</oboInOwl:hasExactSynonym>
@@ -2030,6 +2029,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_16997">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_26191"/>
+        <rdfs:label>propane-1,2-diol</rdfs:label>
     </owl:Class>
     
 
@@ -2046,7 +2046,7 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_17020 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_17020">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_61266"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_28808"/>
         <rdfs:label>glucomannan</rdfs:label>
     </owl:Class>
     
@@ -2770,7 +2770,7 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_18233 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_18233">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3716"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000041"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_61266"/>
         <rdfs:label>xyloglucan</rdfs:label>
     </owl:Class>
@@ -2941,6 +2941,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_189560">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000031"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000050"/>
         <rdfs:label>xanthan</rdfs:label>
     </owl:Class>
     
@@ -3558,7 +3559,7 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_23456 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_23456">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_25140"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000047"/>
         <rdfs:label>cyclodextrin</rdfs:label>
     </owl:Class>
     
@@ -4384,7 +4385,10 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_27680 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_27680">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_18154"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000031"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_28808"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_61266"/>
         <rdfs:label>galactomannan</rdfs:label>
     </owl:Class>
     
@@ -6016,7 +6020,7 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_3435 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_3435">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000031"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
         <rdfs:label>carrageenan</rdfs:label>
     </owl:Class>
     
@@ -6354,12 +6358,6 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/CHEBI_3716 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_3716"/>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/CHEBI_37163 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_37163">
@@ -6372,7 +6370,9 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_37165 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_37165">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_18154"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000033"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000043"/>
         <rdfs:label>galactan</rdfs:label>
     </owl:Class>
     
@@ -7594,7 +7594,7 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_62864 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_62864">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50699"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000047"/>
         <rdfs:label>xylooligosaccharide</rdfs:label>
     </owl:Class>
     
@@ -7694,7 +7694,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_6457">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000005"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_26004"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000008"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000032"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000034"/>
         <rdfs:label>lignin</rdfs:label>
     </owl:Class>
     
@@ -8313,8 +8315,7 @@
     <!-- http://purl.obolibrary.org/obo/CHEBI_74961 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_74961">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000006"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50699"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CDNO_0000047"/>
         <rdfs:label>raffinose family oligosaccharide</rdfs:label>
     </owl:Class>
     

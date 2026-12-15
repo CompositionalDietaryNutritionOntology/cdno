@@ -68,7 +68,7 @@ CDNO:0200047,alanine,INFOODs:ALA,USDA_fdc_id:1222,USDA_nutrient_nbr:513
 CDNO:0200048,arginine,INFOODs:ARG,USDA_fdc_id:1220,USDA_nutrient_nbr:511
 CDNO:0200049,asparagine,INFOODs:ASN,USDA_fdc_id:1231,USDA_nutrient_nbr:525
 CDNO:0200050,aspartic acid,INFOODs:ASP,USDA_fdc_id:1223,USDA_nutrient_nbr:514
-CDNO:0200051,cysteine,INFOODs:CYSTE,USDA_fdc_id:1216|USDA_fdc_id:1232,USDA_nutrient_nbr:507|USDA_nutrient_nbr:526
+CDNO:0200051,cysteine,INFOODs:CYSTE,USDA_fdc_id:1232,USDA_nutrient_nbr:526
 CDNO:0200052,glutamic acid,INFOODs:GLU,USDA_fdc_id:1224,USDA_nutrient_nbr:515
 CDNO:0200053,glutamine,INFOODs:GLN,USDA_fdc_id:1233,USDA_nutrient_nbr:528
 CDNO:0200054,glycine,INFOODs:GLY,USDA_fdc_id:1225,USDA_nutrient_nbr:516
@@ -654,7 +654,7 @@ CDNO:0200434,quinic acid,INFOODs:QUINAC,USDA_fdc_id:1044,USDA_nutrient_nbr:248
 CDNO:0200435,pyruvic acid,INFOODs:PYRAC,USDA_fdc_id:1043,USDA_nutrient_nbr:247
 CDNO:0200436,shikimic acid,INFOODs:SHIKAC,,
 CDNO:0200437,succinic acid,INFOODs:SUCAC,USDA_fdc_id:1046,USDA_nutrient_nbr:250
-CDNO:0200438,tartaric acid,INFOODs:TARAC,USDA_fdc_id:1047|USDA_fdc_id:1048,USDA_nutrient_nbr:251|USDA_nutrient_nbr:252
+CDNO:0200438,tartaric acid,INFOODs:TARAC,USDA_fdc_id:1047,USDA_nutrient_nbr:251
 CDNO:0200439,isocitric acid,INFOODs:ISOCAC,USDA_fdc_id:1037,USDA_nutrient_nbr:241
 CDNO:0200440,oxaloacetic acid,INFOODs:OXACAC,USDA_fdc_id:1040,USDA_nutrient_nbr:244
 CDNO:0200441,inositol,INFOODs:INOTL,USDA_fdc_id:1181,USDA_nutrient_nbr:422

@@ -554,9 +554,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0200051">
         <oboInOwl:hasDbXref>INFOODs:CYSTE</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>USDA_fdc_id:1216</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>USDA_fdc_id:1232</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>USDA_nutrient_nbr:507</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>USDA_nutrient_nbr:526</oboInOwl:hasDbXref>
     </owl:Class>
     
@@ -3564,9 +3562,7 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CDNO_0200438">
         <oboInOwl:hasDbXref>INFOODs:TARAC</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>USDA_fdc_id:1047</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>USDA_fdc_id:1048</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>USDA_nutrient_nbr:251</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>USDA_nutrient_nbr:252</oboInOwl:hasDbXref>
     </owl:Class>
     
 
